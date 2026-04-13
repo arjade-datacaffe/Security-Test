@@ -2,9 +2,9 @@ name: Security Scanning
 
 on:
   pull_request:
-    branches: [main]
+    branches: [master]
   push:
-    branches: [main]
+    branches: [master]
 
 concurrency:
   group: security-${{ github.ref }}
